@@ -1,1 +1,3 @@
-Welcome to the gold-standard wiki!
+# Gold Standard Web Components
+
+[[Accessibility]]
