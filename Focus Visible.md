@@ -8,7 +8,12 @@ By default, the browser will provide your component's input elements with a defa
 
 One exception to this rule is if you want to treat the entire component as a single, focusable element.
 
-Consider a typical spinner component that contains Up and Down buttons. In this situation, it's helpful to make the entire component focusable as a unit, rather than forcing your user to have to tab through each of those buttons separately.
+Consider a typical spinner component that contains Up and Down buttons. In this situation, it's helpful to make the entire component focusable as a unit. This lets the user tab through it with a single keystroke, rather than forcing them to tab through each button element separately.
+
+In the example below, the component turns off the focus rectangle on the buttons. If the user clicks/taps on the buttons, they won't see the focus on the individual button. Instead, the component itself will receive the focus. Accordingly, the component shows a focus rectangle on the top-level host element.
+
+*** TODO: Confirm this example works ***
+
 ```
 <polymer-element name="sample-spinner">
 <template>
@@ -39,3 +44,4 @@ Polymer({
 </polymer-element>
 ```
 
+Note that the component also makes itself focusable by setting the tabIndex attribute. See [[Focusable]] for more details.
