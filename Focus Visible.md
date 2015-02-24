@@ -42,7 +42,8 @@ Polymer({
     }
   }
   
-});</script>
+});
+</script>
 </polymer-element>
 ```
 
