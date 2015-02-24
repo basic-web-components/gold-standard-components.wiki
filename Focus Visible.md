@@ -16,6 +16,8 @@ In the example below, the component turns off the focus rectangle on the buttons
 
 *** TODO: Confirm this example works ***
 
+[Demo](http://jsbin.com/zuvemi/edit)
+
 ```
 <polymer-element name="sample-spinner">
 <template>
