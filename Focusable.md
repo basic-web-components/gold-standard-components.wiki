@@ -31,17 +31,6 @@ Polymer({
 </template>
 ```
 
-## Focus rectangle
-
-Treating the entire component as a focusable object
-
-```
-:host(:focus) {
-  outline: 1px dotted; /* Safari/IE */
-  outline: auto 5px -webkit-focus-ring-color; /* Chrome/Webkit */
-}
-```
-
 ## Focus order
 
 If the component has multiple focusable elements, is the observed tab order reasonable?

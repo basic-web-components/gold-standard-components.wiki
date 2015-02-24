@@ -8,7 +8,7 @@ Item  | Description
 :---- | -----------
 [[Focusable]] | If the component is interactive, can you navigate to the component with Tab and Shift+Tab? If the component has multiple focusable elements, is the observed tab order reasonable?
 Aggregate focus | If all elements with the component are accessible with the keyboard, does the component present itself as a single focusable element? Example: A dropdown combo box has both a text input portion and a dropdown button. These are typically independently focusable elements, but in the context of a combo box, the overall combo box should be presented as the focusable element.
-Focus rectangle | Can you easily see when the component has focus?
+[[Focus Visible]] | Can you easily see when the component has focus?
 Keyboard support | Can you use the basic aspects of component exclusively with the keyboard?
 Keyboard locality | By default, does the component only respond to keys pressed while the keyboard has focus? (Unless a component’s main purpose is to add global keyboard shortcuts, by default, a component shouldn’t automatically handle keys pressed while other elements have focus.)
 Labels | If the component has subelements that do not have visible text labels, do those subelements expose a text label via aria-label or aria-labelled by?
