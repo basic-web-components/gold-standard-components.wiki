@@ -1,4 +1,4 @@
-[[Home]] &raquo; [Accessibility](Home#Accessibility)
+[Checklist](Home) &raquo; [Accessibility](Home#Accessibility)
 
 # Can you easily see when the component has focus?
 
