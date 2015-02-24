@@ -23,13 +23,11 @@ Polymer({
 
 ## Setting tabIndex on an child element which isn't normally interactive
 
-```
-<template>
-  <div tabIndex="-1">
-    ...
-  </div>
-</template>
-```
+    <template>
+      <div tabIndex="-1">
+        ...
+      </div>
+    </template>
 
 ## Focus order
 
