@@ -1,4 +1,4 @@
-[[Home]] &raquo; [Accessibility](Home#Accessibility)
+[Checklist](Home) &raquo; [Accessibility](Home#Accessibility)
 
 # If the component is interactive, can you navigate to — and through — the component using Tab and Shift+Tab?
 
