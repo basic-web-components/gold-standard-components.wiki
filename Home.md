@@ -6,7 +6,7 @@ This is a working draft of a checklist to define a "gold standard" for web compo
 
 Item  | Description
 :---- | -----------
-Focusable | If the component is interactive, can you navigate to the component with Tab / Shift+Tab? If the component has multiple focusable elements, is the observed tab order reasonable?
+[[Focusable]] | If the component is interactive, can you navigate to the component with Tab / Shift+Tab? If the component has multiple focusable elements, is the observed tab order reasonable?
 
 Keyboard support
 Can you use the basic aspects of component exclusively with the keyboard?
