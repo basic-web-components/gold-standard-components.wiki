@@ -18,35 +18,33 @@ In the example below, the component turns off the focus rectangle on the buttons
 
 [Demo](http://jsbin.com/zuvemi/edit)
 
-```
-<polymer-element name="sample-spinner">
-<template>
-  <style>
-  :host(:focus) {
-    outline: 1px dotted; /* Safari/IE */
-    outline: auto 5px -webkit-focus-ring-color; /* Chrome/Webkit */
-  }
-
-  button {
-    outline: none;
-  }
-  </style>
-  <button id="up">Up</button>
-  <button id="down">Down</button>
-</template>
-<script>
-Polymer({
-
-  ready: function() {
-    if (this.getAttribute("tabIndex") == null) {
-      // No tabIndex specified; use default value.
-      this.tabIndex = -1;
-    }
-  }
-  
-});
-</script>
-</polymer-element>
-```
+    <polymer-element name="sample-spinner">
+    <template>
+      <style>
+      :host(:focus) {
+        outline: 1px dotted; /* Safari/IE */
+        outline: auto 5px -webkit-focus-ring-color; /* Chrome/Webkit */
+      }
+    
+      button {
+        outline: none;
+      }
+      </style>
+      <button id="up">Up</button>
+      <button id="down">Down</button>
+    </template>
+    <script>
+    Polymer({
+    
+      ready: function() {
+        if (this.getAttribute("tabIndex") == null) {
+          // No tabIndex specified; use default value.
+          this.tabIndex = -1;
+        }
+      }
+      
+    });
+    </script>
+    </polymer-element>
 
 Note that the component also makes itself focusable by setting the tabIndex attribute. See [[Focusable]] for more details.
