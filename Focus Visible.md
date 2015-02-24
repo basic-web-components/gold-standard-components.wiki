@@ -1,3 +1,5 @@
+[[Home]] &raquo; [Accessibility](Home#Accessibility)
+
 _Can you easily see when the component has focus?_
 
 ## Preserve standard focus indicator
